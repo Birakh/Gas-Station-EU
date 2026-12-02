@@ -3,10 +3,6 @@
   "source": "Yahoo",
   "data": [
     {
-      "date": "2026-09-01",
-      "price_usd": 94.65
-    },
-    {
       "date": "2026-09-02",
       "price_usd": 95.63
     },
@@ -255,8 +251,12 @@
       "price_usd": 95.66
     },
     {
+      "date": "2026-12-01",
+      "price_usd": 94.79
+    },
+    {
       "date": "2026-12-02",
-      "price_usd": 91.82
+      "price_usd": 93.01
     }
   ]
 }
