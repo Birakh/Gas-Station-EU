@@ -1,9 +1,9 @@
 {
   "date": "2026-12-17",
-  "price_usd": 87.1,
-  "price_eur": 81.32,
+  "price_usd": 87.42,
+  "price_eur": 81.62,
   "previous_price_usd": 104.82,
-  "change_pct": -16.91,
+  "change_pct": -16.6,
   "eur_usd_rate": 1.0711,
   "source": "Yahoo"
 }
